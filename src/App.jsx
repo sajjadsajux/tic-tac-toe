@@ -1,11 +1,21 @@
-import "./App.css";
-
-function App() {
+export default function Sqaure() {
   return (
-    <>
-      <h1>Hello World!</h1>
-    </>
+    <div>
+      <div>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+      </div>
+      <div>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+      </div>
+      <div>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+        <button className="h-24 w-24  border border-black text-3xl text-center">X</button>
+      </div>
+    </div>
   );
 }
-
-export default App;
